@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="es-Es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        table, th, td {
+            border: 1px solid black;
+            border-collapse: collapse;
+            text-align: center;
+        }
+        caption {
+            color: blueviolet;
+            font-weight: bold;
+            padding: 8px;
+        }
+
+    </style>
+
+</head>
+<body>
+    
+    <h1 style="text-decoration: underline; text-align: center;"> 2.1 HTML. [Erik Brandon Bird]</h1>
+
+    <p>En esta actividad debes reproducir la web que consta de varios párrafos, una lista desordenada anidada y una lista ordenada, enlaces, una imagen, una tabla y un div</p>
+    
+    <p>Este es un <span style="color: blue;">párrafo</span> con salto de linea aquí <br> Y aqui continua en otra línea</p>
+
+    <hr>
+
+    <h2>Lista de tareas del día</h2>
+  <ul>
+    <li>Desayunar</li>
+    <li>Ir al gimnasio</li>
+        <ul>
+        <li>Pesas</li>
+        <li>Cardio</li>
+        </ul>
+    <li>Hacer las tareas de Lenguaje de marcas</li>
+    <li>Prepararme para ir a clase</li>
+  </ul>
+
+  <h2>Lista de tareas del día</h2>
+  <ol type="A">
+    <li>Encender el router</li>
+    <li>Abrir el navegador</li>
+    <li>Buscar información</li>
+  </ol>
+  
+  <h2>Enlaces útiles</h2>
+
+  <a href="https://ieselrincon.es/">Visitar la web del IES El Rincón</a><br>
+  <a href="Pagina contacto.html">Ir a la pagina de contacto</a><br>
+
+  <hr>
+
+  <h2>Mapa de las Islas Canarias</h2>
+  <img src="mapa_canarias.png" alt="Mapa del archipielago canario" style="width: 25%"/>
+
+  <hr>
+
+  <h2>Tabla de horario</h2>
+    <table> <!--etiqueta para crear la tabla-->
+
+      <caption>Horario semanal</caption> <!--etiqueta para crear el título de la tabla-->
+
+      <tr>  <!--Etiqueta para crear la fila1 -->
+        <th>Hora</th>  <!--Etiqueta para crear un encabezado de la fila 1-->
+        <th>Lunes</th>  <!--Etiqueta para crear un encabezado de la fila 1-->
+        <th>Martes</th>
+        <th>Miércoles</th>  <!--Etiqueta para crear un encabezado de la fila 1-->
+        <th>Jueves</th>  <!--Etiqueta para crear un encabezado de la fila 1-->
+        <th>Viernes</th>  <!--Etiqueta para crear un encabezado de la fila 1-->
+      </tr>
+
+      <tr>  <!--Etiqueta para crear una fila 2-->
+        <td>15:00 - 16:50</td>  <!--Etiqueta para crear una columna dentro de la fila 2-->
+        <td>PNI</td>  <!--Etiqueta para crear una columna dentro de la fila 2-->
+        <td>IDP</td>  <!--Etiqueta para crear una columna dentro de la fila 2-->
+        <td>ITK</td>  <!--Etiqueta para crear una columna dentro de la fila 2-->
+        <td>LND</td>  <!--Etiqueta para crear una columna dentro de la fila 2-->
+        <td rowspan="2">FUW</td>  <!--Etiqueta para crear una columna dentro de la fila 2-->
+      </tr>
+
+      <tr>  <!--Etiqueta para crear una fila 3-->
+        <td>16:50 - 17:45</td>  <!--Etiqueta para crear una columna dentro de la fila 3-->
+        <td>FUW</td>  <!--Etiqueta para crear una columna dentro de la fila 3-->
+        <td>Inglés</td>  <!--Etiqueta para crear una columna dentro de la fila 3-->
+        <td>DIG</td>  <!--Etiqueta para crear una columna dentro de la fila 3-->
+        <td>Inglés</td>  <!--Etiqueta para crear una columna dentro de la fila 3-->
+      </tr>
+
+      <tr>  <!--Etiqueta para crear una fila 4-->
+        <td>17:45 - 18:00</td>  <!--Etiqueta para crear una columna dentro de la fila 4-->
+        <td colspan="5">Recreo</td>  <!--Etiqueta para crear una columna dentro de la fila 4-->
+      </tr>
+      
+      <tr>  <!--Etiqueta para crear una fila 5-->
+        <td>18:00 - 18:55</td>  <!--Etiqueta para crear una columna dentro de la fila 5-->
+        <td colspan="5" rowspan="3">Taller</td>  <!--Etiqueta para crear una columna dentro de la fila 5-->
+      </tr>
+
+      <tr>  <!--Etiqueta para crear una fila 6-->
+        <td>18:55 - 19:50</td>  <!--Etiqueta para crear una columna dentro de la fila 6-->
+      </tr>
+
+      <tr>  <!--Etiqueta para crear una fila 7-->
+        <td>19:50 - 20:45</td>  <!--Etiqueta para crear una columna dentro de la fila 7-->
+      </tr>
+
+    </table>
+
+    <h2>Bloque con div y span</h2>
+
+    <div style="
+    padding-top: 20px; 
+    padding-bottom: 20px; 
+    background-color: rgb(233, 231, 231);
+    color: rgb(22, 116, 9);">
+    
+    <p>
+        Esto es un párrafo dentro de un div, y aqui hay un
+        <span style="color: rgb(255, 0, 0);">span</span> 
+        que cambia el color de una palabra.
+    </p>
+    
+    <!-- Se usa span para aplicar estilos a una porción específica del texto -->
+</div>
+
+</body>
+</html>

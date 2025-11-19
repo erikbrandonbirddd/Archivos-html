@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="es-Es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Formulario</title>
+</head>
+<body>
+    
+    <h2>Formulario ejemplo</h2>
+
+    <!-- Etiqueta form para crear formularios. Permite a un usuario enviar información a un servidor web -->
+    <form action="">
+
+        <!-- Agrupa varios controles relacionados -->
+        <fieldset style="background-color: white;">
+            <legend>Datos del usuario</legend> <!-- Título o descripción del grupo -->
+
+            <!-- Campo de texto -->
+            <label for="">Nombre de usuario</label><br>
+            <input type="text"><br><br> <!-- Atributo tipo texto para insertar texto -->
+
+            <!-- Campo de contraseña -->
+            <label for="">Contraseña</label><br>
+            <input type="password"><br><br> <!-- Campo para contraseñas -->
+
+            <!-- Campo de correo electrónico -->
+            <label for="">Correo electrónico</label><br>
+            <input type="email"><br><br> <!-- Atributo tipo correo válido -->
+        </fieldset>
+
+        <br>
+
+        <!-- Agrupa campos de envío de archivos -->
+        <fieldset style="background-color: rgb(104, 212, 94);">
+            <legend>Envío de archivos</legend> <!-- Título del grupo -->
+
+            <!-- Campo de fecha -->
+            <label for="">Fecha y hora</label><br>
+            <input type="date"><br><br> <!-- Atributo tipo fecha con calendario -->
+
+            <!-- Campo para subir un archivo -->
+            <label for="">Adjunta un fichero</label><br>
+            <input type="file"><br><br> <!-- Campo tipo archivo -->
+        </fieldset>
+
+        <br>
+
+        <!-- Agrupa opciones múltiples -->
+        <fieldset style="background-color: rgb(217, 173, 180);">
+            <legend>Selección múltiple</legend>
+
+            <!-- Checkboxes -->
+            <label for="">Checkbox 1 - Plátanos</label><br>
+            <input type="checkbox" id="platano" name="fruta" value="platano"><br>
+
+            <label for="manzana">Checkbox 2 - Manzanas</label><br>
+            <input type="checkbox" id="manzana" name="fruta" value="manzana"><br>
+
+            <label for="naranja">Checkbox 3 - Naranjas</label><br>
+            <input type="checkbox" id="naranja" name="fruta" value="naranja"><br><br>
+
+            <!-- Radio buttons -->
+            <label>Radio 1 - Tomate</label><br>
+            <input type="radio" name="verdura" value="tomate"><br>
+
+            <label>Radio 2 - Aguacate</label><br>
+            <input type="radio" name="verdura" value="aguacate"><br>
+
+            <label>Radio 3 - Zanahoria</label><br>
+            <input type="radio" name="verdura" value="zanahoria"><br><br>
+
+            <!-- Lista desplegable -->
+            <label for="comida">Selecciona:</label><br>
+            <select id="comida" name="comida">
+                <option value="ternera">Ternera</option>
+                <option value="pollo">Pollo</option>
+                <option value="pescado">Pescado</option>
+            </select>
+        </fieldset>
+
+        <br>
+
+        <!-- Botones -->
+        <button type="submit">Enviar datos</button> <!-- Botón para enviar los datos -->
+        <button type="reset">Limpiar datos</button> <!-- Botón para limpiar el formulario -->
+
+    </form>
+</body>
+</html>
